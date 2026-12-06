@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjektNet")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b302a25d6326c8848d6d55d937ec623be092250e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+539c7bdb979fd6f2a7953c9df43537282dcdf014")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjektNet")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjektNet")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
